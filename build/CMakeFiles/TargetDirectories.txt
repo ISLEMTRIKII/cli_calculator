@@ -1,0 +1,3 @@
+C:/Users/70652517/Desktop/work/cli_calculator/cli_calculator/build/CMakeFiles/cli_calculator.dir
+C:/Users/70652517/Desktop/work/cli_calculator/cli_calculator/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/70652517/Desktop/work/cli_calculator/cli_calculator/build/CMakeFiles/ZERO_CHECK.dir
